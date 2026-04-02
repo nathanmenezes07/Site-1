@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan's Top 5 Letterboxd</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(180deg, #14181c, #0d1117);
+            color: #d8e0e8;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            color: #ffffff;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: #00e054;
+            color: #14181c;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        nav a:hover {
+            background-color: #ff8000;
+            color: white;
+            transform: scale(1.05);
+        }
+
+           
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .filmes {
+            margin-top: 20px;
+        }
+
+        .grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .grid a {
+            display: block;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .grid img {
+            width: 150px;
+            height: 220px;
+            border-radius: 6px;
+        }
+
+        .grid a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        form {
+            margin-top: 30px;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            width: 250px;
+            background-color: #1c2228;
+            color: white;
+        }
+
+        input[type="submit"] {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #00e054;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ff8000;
+            color: white;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #6b7785;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Nathan's Top 5 Letterboxd</h1>
+
+        <nav>
+            <ul>
+                <li>
+                    <br>
+                    <a href="https://letterboxd.com/nathan_comth" target="_blank">
+                        Me siga no Letterboxd
+
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h2>🎬 Filmes favoritos</h2>
+        <br>
+
+        <div class="filmes">
+            <div class="grid">
+
+                <a href="https://letterboxd.com/film/3-iron/" target="_blank">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTM1ODIwNzM5OV5BMl5BanBnXkFtZTcwNjk5MDkyMQ@@._V1_FMjpg_UX1000_.jpg"
+                        alt="Casa Vazia">
+                </a>
+
+                <a href="https://letterboxd.com/film/three-colours-blue/" target="_blank">
+                    <img src="https://a.ltrbxd.com/resized/film-poster/5/1/9/4/2/51942-three-colors-blue-0-230-0-345-crop.jpg?v=2f5ab6d19e"
+                        alt="A Liberdade é Azul">
+                </a>
+
+                <a href="https://letterboxd.com/film/playing/" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/b/bd/Jogo_de_Cena.jpg" alt="Jogo de Cena">
+                </a>
+
+                <a href="https://letterboxd.com/film/beau-travail/" target="_blank">
+                    <img src="https://ingresso-a.akamaihd.net/prd/img/movie/bom-trabalho/2a1795ac-10b9-4ceb-8ec8-9022fad42e2e.webp"
+                        alt="Bom Trabalho">
+                </a>
+
+                <a href="https://letterboxd.com/film/in-the-mood-for-love/" target="_blank">
+                    <img src="https://ingresso-a.akamaihd.net/prd/img/movie/amor-a-flor-da-pele/a6768e66-2ec2-402d-b3d9-84d1153e8dd1.jpg"
+                        alt="Amor à Flor da Pele">
+                </a>
+
+            </div>
+        </div>
+
+        <form>
+            <p>Indique um filme:</p>
+            <input type="text" placeholder="Digite um filme...">
+            <input type="submit" value="Enviar">
+        </form>
+
+        <footer>
+            <p>Feito por Nathan 🎥</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
